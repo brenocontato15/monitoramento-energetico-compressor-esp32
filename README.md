@@ -1,4 +1,4 @@
-# Protótipo para Aquisição de Dados e Monitoramento do Desempenho e da Eficiência Energética de um Compressor Alternativo de Pistão
+# Desenvolvimento de um Protótipo para Aquisição de Dados e Monitoramento do Desempenho e da Eficiência Energética de um Compressor Alternativo de Pistão
 
 Repositório oficial contendo o firmware embarcado em C++ desenvolvido no âmbito do Trabalho de Conclusão de Curso (TCC) em **Tecnologia em Mecatrônica Industrial** pelo **Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE)**, Campus Fortaleza.
 
